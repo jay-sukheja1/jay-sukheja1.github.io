@@ -28,7 +28,7 @@ This repository contains the source code for my personal portfolio website, feat
 ## Project Structure
 
 - `index.html`: The main landing page.
-- `work.html`: Portfolio projects page.
+- `projects.html`: Portfolio projects page.
 - `resume.html`: Resume page.
 - `css/`: Contains all stylesheets.
 - `js/`: JavaScript files for interactivity.
