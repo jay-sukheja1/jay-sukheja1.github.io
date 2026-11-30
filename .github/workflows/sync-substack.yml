@@ -1,0 +1,36 @@
+name: Sync Substack Posts
+
+on:
+  schedule:
+    - cron: "0 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Fetch Substack RSS feed
+        run: python .github/scripts/fetch_substack.py
+
+      - name: Commit updated posts.json
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          if ! git diff --quiet resources/posts.json; then
+            git add resources/posts.json
+            git commit -m "chore: sync Substack posts"
+            git push
+          else
+            echo "No new Substack posts."
+          fi
