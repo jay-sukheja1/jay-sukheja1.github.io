@@ -2,6 +2,15 @@
     "posts":  [
                   {
                       "type":  "note",
+                      "title":  "if I can\u0027t see your face,",
+                      "link":  "https://substack.com/@jaykun1/note/c-398150805",
+                      "date":  "2026-11-30",
+                      "displayDate":  "Nov 30, 2026",
+                      "readTime":  "Note",
+                      "excerpt":  "please just say my name"
+                  },
+                  {
+                      "type":  "note",
                       "title":  "what is beauty, if not embraced,",
                       "link":  "https://substack.com/@jaykun1/note/c-397386063",
                       "date":  "2026-11-29",

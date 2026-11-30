@@ -2,7 +2,7 @@ name: Sync Substack Posts
 
 on:
   schedule:
-    - cron: "0 * * * *"
+    - cron: "17,47 * * * *"
   workflow_dispatch:
 
 permissions:
