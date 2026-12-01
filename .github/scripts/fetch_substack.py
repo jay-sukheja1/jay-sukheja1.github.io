@@ -7,6 +7,9 @@ import json
 import math
 from pathlib import Path
 import re
+import subprocess
+import sys
+import urllib.error
 import urllib.request
 import xml.etree.ElementTree as ET
 
@@ -18,7 +21,44 @@ PUBLICATION_URL = f"https://{HANDLE}.substack.com"
 OUTPUT_PATH = Path(__file__).resolve().parents[2] / "resources" / "posts.json"
 MAX_ITEMS = 20
 CONTENT_NS = "{http://purl.org/rss/1.0/modules/content/}encoded"
-HEADERS = {"User-Agent": "Mozilla/5.0 (compatible; PortfolioSubstackSync/1.0)"}
+USER_AGENT = (
+    "Mozilla/5.0 (Windows NT 10.0; Win64; x64) "
+    "AppleWebKit/537.36 (KHTML, like Gecko) "
+    "Chrome/131.0.0.0 Safari/537.36"
+)
+
+
+def fetch_url(url: str, accept: str) -> bytes:
+    """Fetch URL with browser headers, falling back to curl if urllib is blocked."""
+    headers = {
+        "User-Agent": USER_AGENT,
+        "Accept": accept,
+        "Accept-Language": "en-US,en;q=0.9",
+    }
+    req = urllib.request.Request(url, headers=headers)
+    try:
+        with urllib.request.urlopen(req, timeout=20) as resp:
+            return resp.read()
+    except (urllib.error.HTTPError, urllib.error.URLError) as exc:
+        print(f"urllib failed for {url} ({exc}); trying curl...", file=sys.stderr)
+        result = subprocess.run(
+            [
+                "curl",
+                "-fsSL",
+                "--max-time",
+                "20",
+                "-A",
+                USER_AGENT,
+                "-H",
+                f"Accept: {accept}",
+                "-H",
+                "Accept-Language: en-US,en;q=0.9",
+                url,
+            ],
+            capture_output=True,
+            check=True,
+        )
+        return result.stdout
 
 
 def strip_html(raw: str) -> str:
@@ -59,10 +99,7 @@ def format_iso_date(raw_iso: str) -> tuple[str, str]:
 
 def fetch_rss_posts() -> list[dict]:
     """Download and parse long-form Substack RSS posts."""
-    req = urllib.request.Request(FEED_URL, headers=HEADERS)
-    with urllib.request.urlopen(req, timeout=20) as resp:
-        xml_bytes = resp.read()
-
+    xml_bytes = fetch_url(FEED_URL, "application/rss+xml, application/xml, text/xml, */*")
     root = ET.fromstring(xml_bytes)
     channel = root.find("channel")
     items = channel.findall("item") if channel is not None else []
@@ -93,9 +130,8 @@ def fetch_rss_posts() -> list[dict]:
 
 def fetch_notes() -> list[dict]:
     """Download and parse public Substack Notes authored by the user."""
-    req = urllib.request.Request(NOTES_URL, headers=HEADERS)
-    with urllib.request.urlopen(req, timeout=20) as resp:
-        payload = json.loads(resp.read().decode("utf-8"))
+    raw = fetch_url(NOTES_URL, "application/json, text/plain, */*")
+    payload = json.loads(raw.decode("utf-8"))
 
     notes = []
     for entry in payload.get("items", []):
@@ -131,7 +167,22 @@ def fetch_notes() -> list[dict]:
 
 
 def main() -> None:
-    items = fetch_rss_posts() + fetch_notes()
+    items: list[dict] = []
+    errors: list[str] = []
+
+    for label, fetcher in (("RSS posts", fetch_rss_posts), ("Notes", fetch_notes)):
+        try:
+            fetched = fetcher()
+            print(f"Fetched {len(fetched)} {label}")
+            items.extend(fetched)
+        except Exception as exc:
+            msg = f"{label} fetch failed: {exc}"
+            print(msg, file=sys.stderr)
+            errors.append(msg)
+
+    if not items and len(errors) == 2:
+        raise RuntimeError("Both RSS and Notes fetches failed:\n" + "\n".join(errors))
+
     items.sort(key=lambda item: item.get("date") or "", reverse=True)
     data = {
         "publication": PUBLICATION_URL,
