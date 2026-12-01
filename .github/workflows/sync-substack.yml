@@ -15,13 +15,8 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v4
 
-      - name: Set up Python
-        uses: actions/setup-python@v5
-        with:
-          python-version: "3.12"
-
       - name: Fetch Substack posts & notes
-        run: python .github/scripts/fetch_substack.py
+        run: python3 .github/scripts/fetch_substack.py
 
       - name: Commit updated posts.json
         run: |
