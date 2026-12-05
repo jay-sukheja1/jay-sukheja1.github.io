@@ -2,6 +2,15 @@
     "posts":  [
                   {
                       "type":  "note",
+                      "title":  "if you bled",
+                      "link":  "https://substack.com/@jaykun1/note/c-402336912",
+                      "date":  "2026-12-05",
+                      "displayDate":  "Dec 05, 2026",
+                      "readTime":  "Note",
+                      "excerpt":  "i\u0027II bleed the same, if you\u0027re scared i\u0027m on my way"
+                  },
+                  {
+                      "type":  "note",
                       "title":  "yes, i am angry, dear",
                       "link":  "https://substack.com/@jaykun1/note/c-401878231",
                       "date":  "2026-12-04",
@@ -35,24 +44,6 @@
                       "displayDate":  "Dec 01, 2026",
                       "readTime":  "Note",
                       "excerpt":  "but i bleed that way"
-                  },
-                  {
-                      "type":  "note",
-                      "title":  "if I can\u0027t see your face,",
-                      "link":  "https://substack.com/@jaykun1/note/c-398150805",
-                      "date":  "2026-11-30",
-                      "displayDate":  "Nov 30, 2026",
-                      "readTime":  "Note",
-                      "excerpt":  "please just say my name"
-                  },
-                  {
-                      "type":  "note",
-                      "title":  "what is beauty, if not embraced,",
-                      "link":  "https://substack.com/@jaykun1/note/c-397386063",
-                      "date":  "2026-11-29",
-                      "displayDate":  "Nov 29, 2026",
-                      "readTime":  "Note",
-                      "excerpt":  "what is grief, if love not persevere, what is silence, if not a thousand unspoken words, what is home, if not a person"
                   }
               ],
     "publication":  "https://jaykun1.substack.com"
