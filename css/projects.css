@@ -283,7 +283,7 @@ body {
 
 .currently-row {
   display: grid;
-  grid-template-columns: minmax(240px) 1fr;
+  grid-template-columns: 1fr;
   gap: 32px;
   padding: 32px 12px;
   border-bottom: 1px solid rgba(255, 255, 255, 0.12);
@@ -316,10 +316,10 @@ body {
 }
 
 .currently-right {
-  display: flex;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 32px;
   font-family: var(--font-sora);
-  flex-direction: row;
-  justify-content: space-between;
 }
 
 .currently-item {
@@ -383,7 +383,7 @@ body {
   }
 
   .currently-right {
-    flex-direction: column;
+    grid-template-columns: 1fr;
     gap: 20px;
   }
 
