@@ -2,6 +2,15 @@
     "posts":  [
                   {
                       "type":  "note",
+                      "title":  "fifteen flares inside those ocean eyes,",
+                      "link":  "https://substack.com/@jaykun1/note/c-404136490",
+                      "date":  "2026-12-06",
+                      "displayDate":  "Dec 06, 2026",
+                      "readTime":  "Note",
+                      "excerpt":  "and rippling waves flowing through that ocean hair"
+                  },
+                  {
+                      "type":  "note",
                       "title":  "if you bled",
                       "link":  "https://substack.com/@jaykun1/note/c-402336912",
                       "date":  "2026-12-05",
@@ -26,24 +35,6 @@
                       "displayDate":  "Dec 03, 2026",
                       "readTime":  "Note",
                       "excerpt":  "your ship has sailed, and i’m left here"
-                  },
-                  {
-                      "type":  "note",
-                      "title":  "you still have the privilege to ask me for anything,",
-                      "link":  "https://substack.com/@jaykun1/note/c-401267201",
-                      "date":  "2026-12-02",
-                      "displayDate":  "Dec 02, 2026",
-                      "readTime":  "Note",
-                      "excerpt":  "and i would still love to have the pleasure of doing anything for you"
-                  },
-                  {
-                      "type":  "note",
-                      "title":  "don\u0027t wanna cry,",
-                      "link":  "https://substack.com/@jaykun1/note/c-398296709",
-                      "date":  "2026-12-01",
-                      "displayDate":  "Dec 01, 2026",
-                      "readTime":  "Note",
-                      "excerpt":  "but i bleed that way"
                   }
               ],
     "publication":  "https://jaykun1.substack.com"
