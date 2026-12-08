@@ -2,6 +2,15 @@
     "posts":  [
                   {
                       "type":  "note",
+                      "title":  "if i’m the night, you’re the dream",
+                      "link":  "https://substack.com/@jaykun1/note/c-406120499",
+                      "date":  "2026-12-07",
+                      "displayDate":  "Dec 07, 2026",
+                      "readTime":  "Note",
+                      "excerpt":  "if i’m the blank page, you’re the words if i’m the lost traveler, you’re the shade"
+                  },
+                  {
+                      "type":  "note",
                       "title":  "fifteen flares inside those ocean eyes,",
                       "link":  "https://substack.com/@jaykun1/note/c-404136490",
                       "date":  "2026-12-06",
@@ -26,15 +35,6 @@
                       "displayDate":  "Dec 04, 2026",
                       "readTime":  "Note",
                       "excerpt":  "i\u0027ll always be"
-                  },
-                  {
-                      "type":  "note",
-                      "title":  "these feelings i’ll harbor,",
-                      "link":  "https://substack.com/@jaykun1/note/c-400163038",
-                      "date":  "2026-12-03",
-                      "displayDate":  "Dec 03, 2026",
-                      "readTime":  "Note",
-                      "excerpt":  "your ship has sailed, and i’m left here"
                   }
               ],
     "publication":  "https://jaykun1.substack.com"
