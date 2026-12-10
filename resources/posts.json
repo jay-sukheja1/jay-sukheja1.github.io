@@ -2,6 +2,24 @@
     "posts":  [
                   {
                       "type":  "note",
+                      "title":  "there’s no sleep,",
+                      "link":  "https://substack.com/@jaykun1/note/c-406456906",
+                      "date":  "2026-12-09",
+                      "displayDate":  "Dec 09, 2026",
+                      "readTime":  "Note",
+                      "excerpt":  "there’s no dreams, when you’re gone, there’s no me"
+                  },
+                  {
+                      "type":  "note",
+                      "title":  "a light i’ve never seen before",
+                      "link":  "https://substack.com/@jaykun1/note/c-406305595",
+                      "date":  "2026-12-08",
+                      "displayDate":  "Dec 08, 2026",
+                      "readTime":  "Note",
+                      "excerpt":  "me with a smiling face i found because of you"
+                  },
+                  {
+                      "type":  "note",
                       "title":  "if i’m the night, you’re the dream",
                       "link":  "https://substack.com/@jaykun1/note/c-406120499",
                       "date":  "2026-12-07",
@@ -26,15 +44,6 @@
                       "displayDate":  "Dec 05, 2026",
                       "readTime":  "Note",
                       "excerpt":  "i\u0027II bleed the same, if you\u0027re scared i\u0027m on my way"
-                  },
-                  {
-                      "type":  "note",
-                      "title":  "yes, i am angry, dear",
-                      "link":  "https://substack.com/@jaykun1/note/c-401878231",
-                      "date":  "2026-12-04",
-                      "displayDate":  "Dec 04, 2026",
-                      "readTime":  "Note",
-                      "excerpt":  "i\u0027ll always be"
                   }
               ],
     "publication":  "https://jaykun1.substack.com"
