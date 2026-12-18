@@ -1,35 +1,20 @@
-# Jay's Portfolio
+# Jay's Portfolio (React + Vite)
 
-A personal portfolio website showcasing my work as a Creative Designer & Developer.
-
-## Overview
-
-This repository contains the source code for my personal portfolio website, featuring a modern, interactive, and responsive design.
+A personal portfolio website showcasing my work as a Creative Designer & Developer, built with React, Vite, React Router, and Framer Motion.
 
 **Website:** [jay-sukheja1.github.io](https://jay-sukheja1.github.io/)
 
-### Features
+## Pages
 
-- **Modern Design:** Clean, beautiful aesthetics with smooth animations and hover effects.
-- **Responsive Layout:** Works seamlessly across desktops, tablets, and mobile devices.
-- **Interactive UI:** Custom cursor that follows the user's mouse movements and 3D tilt effects on project cards for an engaging user experience.
-- **Sections:**
-  - `Home`: Introduction and hero section.
-  - `Work`: Showcase of my projects and case studies.
-  - `Skills`: Overview of my technical and design skills.
-  - `Resume`: My professional experience and background.
+- `/` — Home (Hero, Bio, Featured Works, Substack Writing, Contact CTA & interactive `jaykun` garden footer)
+- `/projects` — Work & Currently learning
+- `/skills` — Interactive Skills accordion
+- `/resume` — Printable / downloadable Resume & Contact
 
-## Technology Stack
+## Scripts
 
-- **HTML5:** Semantic structure and content.
-- **CSS3:** Vanilla CSS for styling, animations, layout, and responsive design.
-- **JavaScript:** Interactivity, custom cursor, tilt card logic, and smooth scrolling.
-
-## Project Structure
-
-- `index.html`: The main landing page.
-- `projects.html`: Portfolio projects page.
-- `resume.html`: Resume page.
-- `css/`: Contains all stylesheets.
-- `js/`: JavaScript files for interactivity.
-- `resources/`: Images, icons, and other assets.
+- `npm run dev` — Start local development server
+- `npm run build` — Build production bundle into `dist/`
+- `npm run lint` — Run Oxlint checks
+- `npm run sync-notes` — Fetch Substack RSS posts & Notes into `public/resources/posts.json` (Python)
+- `npm run sync-notes:ps` — Fetch Substack Notes into `public/resources/posts.json` (PowerShell)

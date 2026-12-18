@@ -1,0 +1,499 @@
+/* ── Skills Page Styles (scoped to .page-skills) ── */
+
+.page-skills {
+  font-family: var(--font-sora);
+  background: var(--black);
+  color: var(--white);
+}
+
+/* ── Nav ── */
+.page-skills .nav {
+  position: relative;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 22px 61px;
+  z-index: 10;
+  background: var(--black);
+}
+
+.page-skills .nav-logo {
+  font-family: var(--font-skranji);
+  font-weight: 500;
+  font-size: 20px;
+  color: var(--white);
+  text-decoration: none;
+}
+
+.page-skills .nav-logo::selection {
+  background: var(--white);
+  color: var(--black);
+}
+
+/* ── Skills Hero (dark, centered) ── */
+.page-skills .skills-hero {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: clamp(60px, 8vw, 120px) clamp(32px, 6vw, 115px)
+    clamp(48px, 6vw, 90px);
+  text-align: center;
+}
+
+.page-skills .skills-hero-title {
+  font-family: var(--font-sora);
+  font-weight: 400;
+  font-size: clamp(48px, 9vw, 130px);
+  line-height: 1.3;
+  color: var(--white);
+  max-width: 1200px;
+}
+
+.page-skills .skills-hero-title::selection {
+  background: var(--white);
+  color: var(--black);
+}
+
+.page-skills #passion {
+  font-family: var(--font-skranji);
+  font-weight: 400;
+  font-size: clamp(48px, 9vw, 130px);
+  line-height: 1.3;
+  color: var(--white);
+  max-width: 900px;
+  transition: color 0.3s ease;
+}
+
+.page-skills #passion::selection {
+  background: var(--white);
+  color: var(--black);
+}
+
+.page-skills #passion:hover {
+  color: var(--accent);
+}
+
+/* ── Accordion Skills Section ── */
+.page-skills .skills-section {
+  position: relative;
+  padding: 30px clamp(20px, 5vw, 80px) 120px;
+  background: var(--black);
+  min-height: 70vh;
+  z-index: 1;
+}
+
+.page-skills .skills-accordion-container {
+  position: relative;
+  z-index: 5;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  max-width: 1040px;
+  margin: 0 auto;
+  width: 100%;
+}
+
+.page-skills .accordion-panel {
+  position: relative;
+  background: rgba(255, 255, 255, 0.025);
+  border-radius: 20px;
+  overflow: hidden;
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  transition:
+    background 0.35s cubic-bezier(0.16, 1, 0.3, 1),
+    border-color 0.35s cubic-bezier(0.16, 1, 0.3, 1),
+    box-shadow 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .page-skills .accordion-panel:hover {
+    background: rgba(255, 255, 255, 0.045);
+    border-color: rgba(255, 255, 255, 0.16);
+  }
+}
+
+.page-skills .accordion-panel.active {
+  background: rgba(255, 255, 255, 0.05);
+  border-color: rgba(255, 255, 255, 0.2);
+  box-shadow:
+    0 20px 50px rgba(0, 0, 0, 0.6),
+    0 0 35px rgb(232 148 228 / 0.1);
+}
+
+.page-skills .accordion-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 24px 32px;
+  gap: 20px;
+  cursor: pointer;
+  user-select: none;
+  -webkit-tap-highlight-color: transparent;
+  transition: background 0.2s ease;
+}
+
+.page-skills .accordion-header:active {
+  background: rgba(255, 255, 255, 0.03);
+}
+
+.page-skills .panel-header-left {
+  display: flex;
+  align-items: center;
+  gap: 22px;
+  min-width: 0;
+  flex: 1;
+}
+
+.page-skills .panel-index {
+  font-family: var(--font-mono);
+  font-size: clamp(22px, 2.8vw, 34px);
+  font-weight: 700;
+  color: rgba(255, 255, 255, 0.25);
+  transition: color 0.3s ease;
+  flex-shrink: 0;
+  letter-spacing: -0.02em;
+}
+
+.page-skills .accordion-panel.active .panel-index,
+.page-skills .accordion-panel:hover .panel-index {
+  color: var(--white);
+}
+
+.page-skills .panel-title-group {
+  min-width: 0;
+}
+
+.page-skills .panel-title-group h3 {
+  font-family: var(--font-sora);
+  font-size: clamp(17px, 2vw, 24px);
+  font-weight: 600;
+  color: #ffffff;
+  letter-spacing: -0.01em;
+  margin-bottom: 4px;
+  word-break: break-word;
+}
+
+.page-skills .panel-title-group p {
+  font-family: var(--font-sora);
+  font-size: 13.5px;
+  color: rgba(255, 255, 255, 0.5);
+  line-height: 1.4;
+}
+
+.page-skills .panel-header-right {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  flex-shrink: 0;
+}
+
+.page-skills .panel-arrow {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition:
+    transform 0.4s cubic-bezier(0.16, 1, 0.3, 1),
+    background 0.3s ease,
+    border-color 0.3s ease;
+  flex-shrink: 0;
+}
+
+.page-skills .panel-arrow svg {
+  width: 18px;
+  height: 18px;
+  stroke: #ffffff;
+  transition: transform 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.page-skills .accordion-panel.active .panel-arrow {
+  background: var(--white);
+  border-color: var(--white);
+}
+
+.page-skills .accordion-panel.active .panel-arrow svg {
+  stroke: var(--black);
+  transform: rotate(180deg);
+}
+
+.page-skills .accordion-content {
+  max-height: 0;
+  opacity: 0;
+  overflow: hidden;
+  transition:
+    max-height 0.45s cubic-bezier(0.16, 1, 0.3, 1),
+    opacity 0.35s ease,
+    padding 0.35s ease;
+  padding: 0 32px;
+}
+
+.page-skills .accordion-panel.active .accordion-content {
+  max-height: 1400px;
+  opacity: 1;
+  padding: 0 32px 30px;
+}
+
+.page-skills .accordion-body-inner {
+  padding-top: 20px;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+  display: grid;
+  grid-template-columns: 1.4fr 1fr;
+  gap: 36px;
+  align-items: center;
+}
+
+.page-skills .accordion-left-col {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.page-skills .accordion-concept-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  align-items: center;
+}
+
+.page-skills .concept-pill {
+  background: #2a2a2a;
+  color: #ffffff;
+  font-family: var(--font-sora);
+  font-size: 14px;
+  font-weight: 400;
+  padding: 9px 16px;
+  border-radius: 8px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  transition:
+    background 0.25s ease,
+    transform 0.25s ease,
+    border-color 0.25s ease;
+  user-select: none;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.page-skills .concept-pill:hover {
+  background: #3a3a3a;
+  border-color: rgba(255, 255, 255, 0.2);
+  color: #ffffff;
+}
+
+.page-skills .accordion-right-col {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-end;
+}
+
+.page-skills .accordion-skills-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  align-items: center;
+  justify-content: flex-end;
+}
+
+.page-skills .skill-card-item {
+  width: 60px;
+  height: 60px;
+  border-radius: 14px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  font-size: 45px;
+  line-height: 1;
+  cursor: pointer;
+}
+
+/* ── Responsive ── */
+@media (max-width: 900px) {
+  .page-skills .skills-section {
+    padding: 20px 20px 80px;
+  }
+
+  .page-skills .skills-accordion-container {
+    gap: 14px;
+  }
+
+  .page-skills .accordion-panel {
+    border-radius: 18px;
+  }
+
+  .page-skills .accordion-header {
+    padding: 18px 20px;
+    gap: 14px;
+  }
+
+  .page-skills .panel-header-left {
+    gap: 14px;
+  }
+
+  .page-skills .panel-index {
+    font-size: 22px;
+  }
+
+  .page-skills .panel-title-group h3 {
+    font-size: 17px;
+    line-height: 1.3;
+  }
+
+  .page-skills .panel-title-group p {
+    font-size: 12.5px;
+  }
+
+  .page-skills .panel-arrow {
+    width: 36px;
+    height: 36px;
+  }
+
+  .page-skills .panel-arrow svg {
+    width: 16px;
+    height: 16px;
+  }
+
+  .page-skills .accordion-content {
+    padding: 0 20px;
+  }
+
+  .page-skills .accordion-panel.active .accordion-content {
+    padding: 0 20px 20px;
+  }
+
+  .page-skills .accordion-body-inner {
+    grid-template-columns: 1fr;
+    gap: 20px;
+    padding-top: 16px;
+  }
+
+  .page-skills .accordion-right-col {
+    align-items: flex-start;
+  }
+
+  .page-skills .accordion-skills-grid {
+    justify-content: flex-start;
+    gap: 12px;
+  }
+
+  .page-skills .concept-pill {
+    font-size: 13px;
+    padding: 7px 13px;
+  }
+
+  .page-skills .skill-card-item {
+    width: 48px;
+    height: 48px;
+    font-size: 26px;
+    border-radius: 12px;
+  }
+}
+
+@media (max-width: 768px) {
+  .page-skills .nav {
+    padding: 20px 24px;
+  }
+
+  .page-skills .skills-hero {
+    padding: 100px 24px 32px;
+  }
+}
+
+@media (max-width: 480px) {
+  .page-skills .skills-section {
+    padding: 10px 14px 70px;
+  }
+
+  .page-skills .skills-hero {
+    padding: 70px 14px 24px;
+  }
+
+  .page-skills .skills-hero-title,
+  .page-skills #passion {
+    font-size: clamp(32px, 8.5vw, 44px);
+  }
+
+  .page-skills .skills-accordion-container {
+    gap: 12px;
+  }
+
+  .page-skills .accordion-panel {
+    border-radius: 16px;
+  }
+
+  .page-skills .accordion-header {
+    padding: 14px 14px;
+    gap: 10px;
+  }
+
+  .page-skills .panel-header-left {
+    gap: 10px;
+  }
+
+  .page-skills .panel-index {
+    font-size: 18px;
+  }
+
+  .page-skills .panel-title-group h3 {
+    font-size: 15px;
+    line-height: 1.28;
+    margin-bottom: 2px;
+  }
+
+  .page-skills .panel-title-group p {
+    font-size: 11.5px;
+    line-height: 1.35;
+  }
+
+  .page-skills .panel-arrow {
+    width: 32px;
+    height: 32px;
+  }
+
+  .page-skills .panel-arrow svg {
+    width: 14px;
+    height: 14px;
+  }
+
+  .page-skills .accordion-content {
+    padding: 0 14px;
+  }
+
+  .page-skills .accordion-panel.active .accordion-content {
+    padding: 0 14px 16px;
+  }
+
+  .page-skills .accordion-body-inner {
+    gap: 16px;
+    padding-top: 14px;
+  }
+
+  .page-skills .accordion-concept-pills {
+    gap: 6px;
+  }
+
+  .page-skills .concept-pill {
+    font-size: 11.5px;
+    padding: 6px 10px;
+    border-radius: 6px;
+  }
+
+  .page-skills .accordion-skills-grid {
+    gap: 8px;
+  }
+
+  .page-skills .skill-card-item {
+    width: 42px;
+    height: 42px;
+    font-size: 22px;
+    border-radius: 10px;
+  }
+}

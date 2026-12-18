@@ -2,6 +2,15 @@
     "posts":  [
                   {
                       "type":  "note",
+                      "title":  "how I wish you\u0027d chosen",
+                      "link":  "https://substack.com/@jaykun1/note/c-416007270",
+                      "date":  "2026-12-18",
+                      "displayDate":  "Dec 18, 2026",
+                      "readTime":  "Note",
+                      "excerpt":  "to feed me with bittersweet lies"
+                  },
+                  {
+                      "type":  "note",
                       "title":  "every night i close my eyes like a quiet prayer",
                       "link":  "https://substack.com/@jaykun1/note/c-415356410",
                       "date":  "2026-12-17",
@@ -44,15 +53,6 @@
                       "displayDate":  "Dec 13, 2026",
                       "readTime":  "Note",
                       "excerpt":  "we hope for so much, yet still say we don’t care"
-                  },
-                  {
-                      "type":  "note",
-                      "title":  "how many more nights of grief, and",
-                      "link":  "https://substack.com/@jaykun1/note/c-410143307",
-                      "date":  "2026-12-12",
-                      "displayDate":  "Dec 12, 2026",
-                      "readTime":  "Note",
-                      "excerpt":  "mornings of new hope are left"
                   }
               ],
     "publication":  "https://jaykun1.substack.com"

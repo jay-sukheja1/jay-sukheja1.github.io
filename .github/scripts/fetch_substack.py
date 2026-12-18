@@ -1,4 +1,4 @@
-"""Fetch Substack RSS posts and public Notes, then write to resources/posts.json."""
+"""Fetch Substack RSS posts and public Notes, then write to public/resources/posts.json."""
 
 from datetime import datetime
 from email.utils import parsedate_to_datetime
@@ -18,7 +18,7 @@ USER_ID = 469336356
 FEED_URL = f"https://{HANDLE}.substack.com/feed"
 NOTES_URL = f"https://substack.com/api/v1/reader/feed/profile/{USER_ID}"
 PUBLICATION_URL = f"https://{HANDLE}.substack.com"
-OUTPUT_PATH = Path(__file__).resolve().parents[2] / "resources" / "posts.json"
+OUTPUT_PATH = Path(__file__).resolve().parents[2] / "public" / "resources" / "posts.json"
 MAX_ITEMS = 20
 CONTENT_NS = "{http://purl.org/rss/1.0/modules/content/}encoded"
 USER_AGENT = (
@@ -180,8 +180,11 @@ def main() -> None:
             print(msg, file=sys.stderr)
             errors.append(msg)
 
-    if not items and len(errors) == 2:
-        raise RuntimeError("Both RSS and Notes fetches failed:\n" + "\n".join(errors))
+    if not items:
+        raise RuntimeError(
+            "No RSS posts or Notes fetched; keeping existing posts.json.\n"
+            + "\n".join(errors)
+        )
 
     items.sort(key=lambda item: item.get("date") or "", reverse=True)
     data = {

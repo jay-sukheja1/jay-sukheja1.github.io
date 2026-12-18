@@ -1,10 +1,10 @@
-# Sync Substack Notes into resources/posts.json from your local machine
+# Sync Substack Notes into public/resources/posts.json from your local machine
 $ErrorActionPreference = "Stop"
 
 $handle = "jaykun1"
 $userId = 469336356
 $notesUrl = "https://substack.com/api/v1/reader/feed/profile/$userId"
-$outputPath = Join-Path $PSScriptRoot "..\..\resources\posts.json"
+$outputPath = Join-Path $PSScriptRoot "..\..\public\resources\posts.json"
 
 $resp = Invoke-RestMethod -Uri $notesUrl -Headers @{ "User-Agent" = "Mozilla/5.0" }
 $notes = @(
@@ -43,4 +43,4 @@ $payload = @{
 }
 
 $payload | ConvertTo-Json -Depth 4 | Set-Content -Path $outputPath -Encoding UTF8
-Write-Host "Synced $($notes.Count) notes to resources/posts.json"
+Write-Host "Synced $($notes.Count) notes to public/resources/posts.json"

@@ -1,12 +1,18 @@
 /* ── tilt-card.css ──
-   Faithful vanilla port of unlumen UI's TiltCard / Tilt / ClippedCircle
-   (https://ui.unlumen.com/components/tilt-card)
+   Faithful port of unlumen UI's TiltCard / Tilt / ClippedCircle
 */
 
 .link-to-project {
   display: flex;
   flex-direction: column;
   height: 100%;
+  text-decoration: none;
+  color: white;
+}
+
+.link-to-project::selection {
+  background: var(--white);
+  color: var(--black);
 }
 
 .tilt-card-link {
@@ -27,10 +33,8 @@
   min-height: 220px;
   height: 100%;
   box-sizing: border-box;
-
   background: var(--black);
   border-radius: 15px;
-
   transform-style: preserve-3d;
   will-change: transform, box-shadow;
   transition: box-shadow 0.4s ease-out;
@@ -209,7 +213,6 @@
   opacity: 0.65;
   border: 1px solid var(--tc-border, rgba(255, 255, 255, 0.12));
   border-radius: 8px;
-
   transform: rotate(-5deg);
   transition:
     transform 0.3s ease-out,
@@ -269,7 +272,6 @@
     gap: 8px;
   }
 
-  /* Tag pinned cleanly at top-right */
   .tilt-card-tag {
     position: absolute;
     top: 16px;
@@ -285,7 +287,6 @@
     gap: 7px;
   }
 
-  /* Provide safety right clearance on the title row for the tag */
   .tilt-card-text > span {
     padding-right: 90px;
   }
@@ -336,4 +337,3 @@
     display: none !important;
   }
 }
-

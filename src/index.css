@@ -1,0 +1,8 @@
+@import "tailwindcss";
+@import "./styles/shared.css";
+@import "./styles/tilt-card.css";
+@import "./styles/jaykun-garden.css";
+@import "./styles/home.css";
+@import "./styles/projects.css";
+@import "./styles/skills.css";
+@import "./styles/resume.css";
