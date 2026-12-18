@@ -16633,7 +16633,7 @@ Our bruised arms hung up for sporti
     return { trigger: bTrigger, eyebrow: bEyebrow, word: bWord, key: `0x${key.toString(16)}` };
   };
   const COLORS = {
-    text: "#FFFFFF",
+    text: "#ffffff",
     b_wing: "#7b63b1",
     b_1: "#e78ea0",
     flower: "#F9F8F5",
