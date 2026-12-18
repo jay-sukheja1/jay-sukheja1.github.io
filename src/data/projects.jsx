@@ -6,7 +6,7 @@ const projects = [
     descMore: "Built with React and interactive motion",
     tag: "Personal",
     link: "https://jay-sukheja1.github.io",
-    stack: ["HTML", "CSS", "JavaScript"],
+    stack: ["React"],
     image: "/resources/hero-background.webp",
     featuredOnHome: true,
     icon: (
