@@ -5,6 +5,7 @@ export default function BottomBar() {
   const eyebrowRef = useRef(null)
   const arrowRef = useRef(null)
 
+  let year = 2026;
   return (
     <div className="bottom-bar dot-grid-container">
       <div className="dot-grid-bg" />
@@ -33,7 +34,7 @@ export default function BottomBar() {
         className="bottom-bar-copyright"
         style={{ fontFamily: "var(--font-mono)" }}
       >
-        © 2026 Jay Sukheja
+        © {year} Jay Sukheja
       </p>
     </div>
   )

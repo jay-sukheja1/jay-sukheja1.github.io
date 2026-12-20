@@ -2,6 +2,24 @@
     "posts":  [
                   {
                       "type":  "note",
+                      "title":  "i was holding something beautiful and bright,",
+                      "link":  "https://substack.com/@jaykun1/note/c-417379727",
+                      "date":  "2026-12-20",
+                      "displayDate":  "Dec 20, 2026",
+                      "readTime":  "Note",
+                      "excerpt":  "i was frightened but I did not hide, speaking holy words, the veil fell from my eyes"
+                  },
+                  {
+                      "type":  "note",
+                      "title":  "give peace a chance,",
+                      "link":  "https://substack.com/@jaykun1/note/c-416699550",
+                      "date":  "2026-12-19",
+                      "displayDate":  "Dec 19, 2026",
+                      "readTime":  "Note",
+                      "excerpt":  "let the fear you have fall away"
+                  },
+                  {
+                      "type":  "note",
                       "title":  "how I wish you\u0027d chosen",
                       "link":  "https://substack.com/@jaykun1/note/c-416007270",
                       "date":  "2026-12-18",
@@ -26,33 +44,6 @@
                       "displayDate":  "Dec 16, 2026",
                       "readTime":  "Note",
                       "excerpt":  "that little life denied me"
-                  },
-                  {
-                      "type":  "note",
-                      "title":  "i feel like my patience is fading~",
-                      "link":  "https://substack.com/@jaykun1/note/c-411325215",
-                      "date":  "2026-12-14",
-                      "displayDate":  "Dec 14, 2026",
-                      "readTime":  "Note",
-                      "excerpt":  "day by day night by night breath by breath person by person"
-                  },
-                  {
-                      "type":  "note",
-                      "title":  "grief is all love.",
-                      "link":  "https://substack.com/@jaykun1/note/c-412411179",
-                      "date":  "2026-12-14",
-                      "displayDate":  "Dec 14, 2026",
-                      "readTime":  "Note",
-                      "excerpt":  ""
-                  },
-                  {
-                      "type":  "note",
-                      "title":  "we humans are so weird,",
-                      "link":  "https://substack.com/@jaykun1/note/c-410152971",
-                      "date":  "2026-12-13",
-                      "displayDate":  "Dec 13, 2026",
-                      "readTime":  "Note",
-                      "excerpt":  "we hope for so much, yet still say we don’t care"
                   }
               ],
     "publication":  "https://jaykun1.substack.com"

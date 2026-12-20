@@ -3,7 +3,7 @@ import { useEffect, useRef, useState } from "react"
 const SECRET_CONFIG = {
   trigger: "NjUsPw==",
   eyebrow: "LjV6IzUvdnotMy4yeiM1L3Z6Ozg1Ly56IzUvdno4Pzk7Lyk/ejU8eiM1L3o7ND56PDUoeiM1Lw==",
-  word: "GDY/KSkj",
+  word: "ODY/KSkj",
   key: 0x5a,
 }
 
@@ -21,12 +21,12 @@ function decodeSecret(b64, key = 0x5a) {
 }
 
 const COLORS = {
-  text: "#ffffff",
-  b_wing: "#7b63b1",
-  b_1: "#e78ea0",
-  flower: "#F9F8F5",
-  stem: "#5D8A57",
-  innerLine: "#F8DE7E",
+  text: "#dfdcde",
+  b_wing: "#230913",
+  b_1: "#a24155",
+  flower: "#dfdcde",
+  stem: "#83965e",
+  innerLine: "#4b1025",
   b_2: "#4f3f67",
   line: "#FFB4A8",
   vein: "#8B7D6B",
@@ -368,7 +368,7 @@ export default function JaykunGarden({ eyebrowRef, arrowRef }) {
           x: tp[0],
           y: tp[1],
           R,
-          rot: (r() - 0.5) * 1.0,
+          rot: (r() - 0.5),
           ph1: r() * 6.28,
           ph2: r() * 6.28,
           turns: 1.8 + r() * 1,

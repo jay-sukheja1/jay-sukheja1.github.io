@@ -125,4 +125,4 @@ const currentlyItems = [
 // ]
 
 export default skillPanels
-export { currentlyItems}
+export { currentlyItems }
