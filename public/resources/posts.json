@@ -2,6 +2,33 @@
     "posts":  [
                   {
                       "type":  "note",
+                      "title":  "i have settled into silence",
+                      "link":  "https://substack.com/@jaykun1/note/c-421804875",
+                      "date":  "2026-12-25",
+                      "displayDate":  "Dec 25, 2026",
+                      "readTime":  "Note",
+                      "excerpt":  "by holding it all, patiently waiting for i don\u0027t know what"
+                  },
+                  {
+                      "type":  "note",
+                      "title":  "finally getting a whole day of free time,",
+                      "link":  "https://substack.com/@jaykun1/note/c-418471505",
+                      "date":  "2026-12-24",
+                      "displayDate":  "Dec 24, 2026",
+                      "readTime":  "Note",
+                      "excerpt":  "but wait, what i used to do for fun?"
+                  },
+                  {
+                      "type":  "note",
+                      "title":  "not everything is meant to be translated into language,",
+                      "link":  "https://substack.com/@jaykun1/note/c-418533828",
+                      "date":  "2026-12-21",
+                      "displayDate":  "Dec 21, 2026",
+                      "readTime":  "Note",
+                      "excerpt":  "some feelings stay beautiful when they live only in tears"
+                  },
+                  {
+                      "type":  "note",
                       "title":  "tired enough to crave someone’s shoulder and",
                       "link":  "https://substack.com/@jaykun1/note/c-417681539",
                       "date":  "2026-12-20",
@@ -17,33 +44,6 @@
                       "displayDate":  "Dec 20, 2026",
                       "readTime":  "Note",
                       "excerpt":  "i was frightened but I did not hide, speaking holy words, the veil fell from my eyes"
-                  },
-                  {
-                      "type":  "note",
-                      "title":  "give peace a chance,",
-                      "link":  "https://substack.com/@jaykun1/note/c-416699550",
-                      "date":  "2026-12-19",
-                      "displayDate":  "Dec 19, 2026",
-                      "readTime":  "Note",
-                      "excerpt":  "let the fear you have fall away"
-                  },
-                  {
-                      "type":  "note",
-                      "title":  "how I wish you\u0027d chosen",
-                      "link":  "https://substack.com/@jaykun1/note/c-416007270",
-                      "date":  "2026-12-18",
-                      "displayDate":  "Dec 18, 2026",
-                      "readTime":  "Note",
-                      "excerpt":  "to feed me with bittersweet lies"
-                  },
-                  {
-                      "type":  "note",
-                      "title":  "every night i close my eyes like a quiet prayer",
-                      "link":  "https://substack.com/@jaykun1/note/c-415356410",
-                      "date":  "2026-12-17",
-                      "displayDate":  "Dec 17, 2026",
-                      "readTime":  "Note",
-                      "excerpt":  "hoping the dark finally decides to keep me"
                   }
               ],
     "publication":  "https://jaykun1.substack.com"
