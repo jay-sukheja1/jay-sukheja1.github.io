@@ -428,8 +428,8 @@
 
 .page-home .writing-section *::selection,
 .page-home .writing-section::selection {
-  background: var(--substack-accent);
-  color: var(--white);
+  color: var(--substack-accent);
+  background: var(--white);
 }
 
 .page-home .writing-header {
