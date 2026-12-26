@@ -127,7 +127,7 @@ const projects = [
     desc: "Examination Management Portal",
     descMore:
       "Examination Management Portal (EMP) web application that allows Admin, Examiners, and Students to interact with the system based on their roles.",
-    tag: "Under Development",
+    tag: "Academic",
     link: "https://github.com/25f2002168/examination-management-portal",
     stack: ["Python", "Flask", "Jinja2", "SQLAlchemy"],
     image: "/resources/emp.webp",
