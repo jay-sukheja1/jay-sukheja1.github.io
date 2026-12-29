@@ -1,35 +1,5 @@
 const projects = [
   {
-    id: "portfolio-website",
-    title: "My Personal site",
-    desc: "A website to showcase my projects and skills",
-    descMore: "Built with React and interactive motion",
-    tag: "Personal",
-    link: "https://jay-sukheja1.github.io",
-    stack: ["React"],
-    image: "/resources/hero-background.webp",
-    featuredOnHome: true,
-    icon: (
-      <svg
-        xmlns="http://www.w3.org/2000/svg"
-        width="24"
-        height="24"
-        viewBox="0 0 24 24"
-        fill="none"
-        stroke="currentColor"
-        strokeWidth="2"
-        strokeLinecap="round"
-        strokeLinejoin="round"
-        className="lucide lucide-face-grinning-icon lucide-face-grinning"
-      >
-        <path d="M15 10V9" />
-        <path d="M7.084 14.302a5.12 5.12 0 009.833 0 .24.24 0 00-.235-.302H7.32a.24.24 0 00-.235.302" />
-        <path d="M9 10V9" />
-        <circle cx="12" cy="12" r="10" />
-      </svg>
-    ),
-  },
-  {
     id: "drishti",
     title: "DRISHTI",
     desc: "Real-time operations dashboard for the Indian Polar Research Station",
@@ -131,7 +101,7 @@ const projects = [
     link: "https://github.com/25f2002168/examination-management-portal",
     stack: ["Python", "Flask", "Jinja2", "SQLAlchemy"],
     image: "/resources/emp.webp",
-    featuredOnHome: false,
+    featuredOnHome: true,
     icon: (
       <svg
         xmlns="http://www.w3.org/2000/svg"
