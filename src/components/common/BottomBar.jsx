@@ -3,11 +3,12 @@ import { useRef } from "react"
 import JaykunLights from "./JaykunLights"
 // import JaykunGarden from "./JaykunGarden"
 
+export const CURRENT_YEAR = new Date().getFullYear()
+
 export default function BottomBar() {
   const eyebrowRef = useRef(null)
   const arrowRef = useRef(null)
 
-  let year = 2026;
   return (
     <div className="bottom-bar dot-grid-container">
       <div className="dot-grid-bg" />
@@ -36,7 +37,7 @@ export default function BottomBar() {
         className="bottom-bar-copyright"
         style={{ fontFamily: "var(--font-mono)" }}
       >
-        © {year} Jay Sukheja
+        © { CURRENT_YEAR } Jay Sukheja
       </p>
     </div>
   )

@@ -1,8 +1,8 @@
 import { Fragment, useState } from "react"
 import { Link } from "react-router-dom"
 import resumeData from "../data/resume.jsx"
+import {CURRENT_YEAR} from "../components/common/BottomBar.jsx";
 
-const CURRENT_YEAR = new Date().getFullYear()
 
 const SkillDot = () => (
   <svg
