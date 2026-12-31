@@ -2,6 +2,15 @@
     "posts":  [
                   {
                       "type":  "note",
+                      "title":  "this year,",
+                      "link":  "https://substack.com/@jaykun1/note/c-427419287",
+                      "date":  "2026-12-31",
+                      "displayDate":  "Dec 31, 2026",
+                      "readTime":  "Note",
+                      "excerpt":  "only one prayer, pass all love \u0026 happiness which is saved for me to them"
+                  },
+                  {
+                      "type":  "note",
                       "title":  "it takes a moment",
                       "link":  "https://substack.com/@jaykun1/note/c-426215523",
                       "date":  "2026-12-30",
