@@ -2,6 +2,15 @@
     "posts":  [
                   {
                       "type":  "note",
+                      "title":  "it takes a moment",
+                      "link":  "https://substack.com/@jaykun1/note/c-426215523",
+                      "date":  "2026-12-30",
+                      "displayDate":  "Dec 30, 2026",
+                      "readTime":  "Note",
+                      "excerpt":  "to love someone, and it takes another life to unlove the same"
+                  },
+                  {
+                      "type":  "note",
                       "title":  "​i used to have nothing",
                       "link":  "https://substack.com/@jaykun1/note/c-425157843",
                       "date":  "2026-12-29",
@@ -53,15 +62,6 @@
                       "displayDate":  "Dec 24, 2026",
                       "readTime":  "Note",
                       "excerpt":  "but wait, what i used to do for fun?"
-                  },
-                  {
-                      "type":  "note",
-                      "title":  "not everything is meant to be translated into language,",
-                      "link":  "https://substack.com/@jaykun1/note/c-418533828",
-                      "date":  "2026-12-21",
-                      "displayDate":  "Dec 21, 2026",
-                      "readTime":  "Note",
-                      "excerpt":  "some feelings stay beautiful when they live only in tears"
                   }
               ],
     "publication":  "https://jaykun1.substack.com"
