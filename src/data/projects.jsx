@@ -10,7 +10,6 @@ const projects = [
     stack: ["React", "Go", "Postgres"],
     image: "/resources/drishti.webp",
     featuredOnHome: true,
-    coDevelopedWith: "Team Orchestrators",
     icon: (
       <img
         src="/resources/drishti-logo%20(1).png"
