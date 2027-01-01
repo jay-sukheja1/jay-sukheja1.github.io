@@ -120,6 +120,7 @@ export default function Home() {
               image={project.image}
               icon={project.icon}
               href={project.link}
+              coDevelopedWith={project.coDevelopedWith}
             />
           ))}
         </div>

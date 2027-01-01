@@ -77,6 +77,7 @@ export default function Projects() {
               image={project.image}
               icon={project.icon}
               href={project.link}
+              coDevelopedWith={project.coDevelopedWith}
             />
           ))}
         </div>

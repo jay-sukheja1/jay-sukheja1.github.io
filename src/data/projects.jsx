@@ -2,17 +2,18 @@ const projects = [
   {
     id: "drishti",
     title: "DRISHTI",
-    desc: "Real-time operations dashboard for the Indian Polar Research Station",
+    desc: "Data Reporting & Intelligent Surveillance for High-impact Tracking Interface",
     descMore:
-      "Data Reporting & Intelligent Surveillance for High-impact Tracking Interface",
+      "Real-time operations dashboard for the Indian Polar Research Station",
     tag: "Hackathon",
-    link: "https://github.com/TeamOrchestrators/drishti-frontend",
+    link: "https://github.com/orgs/TeamOrchestrators/repositories",
     stack: ["React", "Tailwind", "Golang", "Postgres"],
     image: "/resources/drishti.webp",
     featuredOnHome: true,
+    coDevelopedWith: "Team Orchestrators",
     icon: (
       <img
-        src="/resources/drishti-logo.svg"
+        src="/resources/drishti-logo%20(1).png"
         alt="DRISHTI Logo"
         style={{ width: 24, height: 24 }}
       />
@@ -58,7 +59,7 @@ const projects = [
       "Lets users sync repositories, index code with vector search, and chat with their codebase using grounded citations.",
     tag: "Under Development",
     link: "https://github.com/jay-sukheja1/devPilot",
-    stack: ["Java", "Spring boot", "React", "TypeScript"],
+    stack: ["Java", "Spring Boot", "TypeScript"],
     image: null,
     featuredOnHome: false,
     icon: (

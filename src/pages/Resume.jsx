@@ -4,7 +4,7 @@ import resumeData from "../data/resume.jsx"
 import {CURRENT_YEAR} from "../components/common/BottomBar.jsx";
 
 
-const SkillDot = () => (
+export const SkillDot = () => (
   <svg
     className="skill-dot"
     width="10"
