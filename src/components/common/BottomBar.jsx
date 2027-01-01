@@ -1,7 +1,7 @@
 import { useRef } from "react"
 // Swap between JaykunLights (Christmas) and JaykunGarden (default) on the line below
 import JaykunLights from "./JaykunLights"
-// import JaykunGarden from "./JaykunGarden"
+import JaykunGarden from "./JaykunGarden"
 
 export const CURRENT_YEAR = new Date().getFullYear()
 
@@ -15,7 +15,7 @@ export default function BottomBar() {
       <p className="bottom-bar-eyebrow" ref={eyebrowRef}>
         your friendly chaos creator
       </p>
-      <JaykunLights eyebrowRef={eyebrowRef} arrowRef={arrowRef} />
+      <JaykunGarden eyebrowRef={eyebrowRef} arrowRef={arrowRef} />
       <button
         ref={arrowRef}
         type="button"
