@@ -7,7 +7,7 @@ const projects = [
       "Real-time operations dashboard for the Indian Polar Research Station",
     tag: "Hackathon",
     link: "https://github.com/orgs/TeamOrchestrators/repositories",
-    stack: ["React", "Tailwind", "Golang", "Postgres"],
+    stack: ["React", "Go", "Postgres"],
     image: "/resources/drishti.webp",
     featuredOnHome: true,
     coDevelopedWith: "Team Orchestrators",
