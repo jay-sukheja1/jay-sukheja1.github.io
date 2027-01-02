@@ -58,7 +58,7 @@ const projects = [
       "Lets users sync repositories, index code with vector search, and chat with their codebase using grounded citations.",
     tag: "Under Development",
     link: "https://github.com/jay-sukheja1/devPilot",
-    stack: ["Java", "Spring Boot", "TypeScript"],
+    stack: ["Java", "Spring AI", "RAG", "TypeScript"],
     image: null,
     featuredOnHome: false,
     icon: (
