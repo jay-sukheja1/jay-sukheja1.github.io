@@ -1,4 +1,5 @@
 /* ── Shared Base, Cursor, CTA, Footer, Bottom Bar ── */
+@import url('https://fonts.googleapis.com/css2?family=Caveat:wght@400..700&display=swap');
 
 *,
 *::before,
@@ -23,6 +24,7 @@
   --substack-bg: #230913;
   --font-inter: "Inter", sans-serif;
   --font-dm: "DM Sans", sans-serif;
+  --font-caveat: "Caveat", sans-serif;
   --font-skranji: "Skranji", sans-serif;
   --font-sora: "Sora", sans-serif;
   --font-coral: "Coral Pixels", sans-serif;
